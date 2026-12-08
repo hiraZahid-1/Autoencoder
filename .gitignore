@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Model files and generated artifacts
+*.h5
+*.hdf5
+*.keras
+*.ckpt
+*.checkpoint
+*.weights
+*.pkl
+*.pickle
+models/
+checkpoints/
+outputs/
+results/
+
+# Dataset files: avoid committing large or sensitive data
+*.csv
+*.txt
+*.data
+*.parquet
+*.zip
+
+# Keep empty data directories when needed
+!dataset/.gitkeep
+!data/.gitkeep
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*

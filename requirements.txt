@@ -1,0 +1,24 @@
+# Dependencies for the NSL-KDD Autoencoder and LSTM notebooks
+# Recommended legacy-compatible environment: Python 3.10
+
+numpy==1.23.5
+pandas==1.5.3
+scipy==1.10.1
+matplotlib==3.7.5
+scikit-learn==1.1.3
+
+# TensorFlow/Keras versions for the notebook-era Keras API
+tensorflow==2.10.1
+keras==2.10.0
+
+# Notebook execution and training visualizations
+jupyter
+ipykernel
+livelossplot==0.5.5
+
+# Google Drive download cells in the original Colab notebooks
+PyDrive==1.3.1
+oauth2client==4.1.3
+
+# Optional Excel support
+openpyxl
